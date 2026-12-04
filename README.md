@@ -72,6 +72,7 @@ It responds in the language you write in.
 - **Metrics drive everything.** No strategy without measurable outcomes.
 - **Context over theory.** Every recommendation calibrates to actual constraints: budget, team, technical capability, market.
 - **No generic advice.** No "best practices" disconnected from the user's situation.
+- **Direction gate.** Before a diagnosis or recommendation is delivered, the skill checks that the cause explains the gap between segments, declares the assumption behind any missing data point, and sizes the choice against the best alternative.
 
 ## Structure
 
